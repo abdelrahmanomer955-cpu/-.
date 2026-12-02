@@ -1,0 +1,30 @@
+{
+ "name": "مصحف الحفظ والمراجعة",
+ "short_name": "مصحف الحفظ",
+ "description": "حفظ القرآن بالتكرار التراكمي (رايح جاي) مع صوت ٧ قرّاء — يعمل بلا إنترنت.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f4f0e5",
+ "theme_color": "#0e6e5c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
